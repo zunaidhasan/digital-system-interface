@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 860" fill="none" role="img" aria-label="Editorial line portrait of Zunaid Hasan">
+  <!-- shoulders / structured black clothing -->
+  <path d="M24 860 C30 712 96 634 200 596 L274 566 L368 566 L452 600 C548 634 606 706 614 860 Z" fill="#000"/>
+  <path d="M300 586 L322 640 L344 586" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+  <path d="M150 660 C170 700 176 760 174 830" stroke="#fff" stroke-width="3" opacity="0.35"/>
+  <path d="M494 664 C478 704 474 764 478 830" stroke="#fff" stroke-width="3" opacity="0.35"/>
+
+  <!-- neck -->
+  <path d="M282 452 L282 566 C282 584 300 596 322 596 C344 596 360 584 360 566 L360 452 Z" fill="#fff"/>
+  <path d="M282 470 C300 512 344 512 360 470" stroke="#000" stroke-width="4" opacity="0.25"/>
+
+  <!-- face -->
+  <path d="M206 282 C206 168 254 118 322 118 C394 118 442 170 442 286 L442 336 C442 428 392 486 324 486 C258 486 206 428 206 336 Z" fill="#fff" stroke="#000" stroke-width="5"/>
+
+  <!-- ears -->
+  <path d="M206 300 C190 296 184 322 194 344 C202 360 210 364 214 362" fill="#fff" stroke="#000" stroke-width="5" stroke-linecap="round"/>
+  <path d="M442 300 C458 296 464 322 454 344 C446 360 438 364 434 362" fill="#fff" stroke="#000" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- hair — thick modern crop, side-combed -->
+  <path d="M196 286 C188 168 250 88 330 88 C416 88 466 158 458 276 C454 316 448 322 444 300 C438 244 414 206 372 194 C322 180 258 190 226 226 C210 244 202 262 200 292 C199 306 197 302 196 286 Z" fill="#000"/>
+  <path d="M240 214 C280 186 336 178 386 196" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+  <path d="M228 250 C268 222 324 214 372 226" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity="0.4"/>
+
+  <!-- eyebrows — slightly arched -->
+  <path d="M240 306 C258 292 292 290 310 300" stroke="#000" stroke-width="9" stroke-linecap="round"/>
+  <path d="M340 300 C360 290 394 292 410 306" stroke="#000" stroke-width="9" stroke-linecap="round"/>
+
+  <!-- eyes — almond, dark brown -->
+  <path d="M242 336 C256 320 292 320 308 336 C292 352 256 352 242 336 Z" fill="#fff" stroke="#000" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M336 336 C352 320 388 320 402 336 C388 352 352 352 336 336 Z" fill="#fff" stroke="#000" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="275" cy="336" r="10" fill="#000"/>
+  <circle cx="369" cy="336" r="10" fill="#000"/>
+
+  <!-- nose — straight, proportional -->
+  <path d="M324 322 L316 386 C312 400 322 408 334 404 C342 401 346 396 348 390" stroke="#000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- beard — full, trimmed -->
+  <path d="M208 316 C214 404 254 474 324 486 C396 474 436 402 440 314 C430 356 408 378 384 372 C360 366 340 352 324 352 C308 352 288 366 264 372 C240 378 218 358 208 316 Z" fill="#000"/>
+  <!-- mustache -->
+  <path d="M282 428 C300 416 348 416 366 428 C352 436 330 440 324 440 C318 440 296 436 282 428 Z" fill="#000"/>
+  <!-- mouth — calm, confident -->
+  <path d="M288 432 C306 444 342 444 360 432" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+  <!-- soul patch accent inside beard -->
+  <path d="M312 462 C320 456 330 456 338 462" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- cheek structure -->
+  <path d="M232 372 C244 392 258 404 274 410" stroke="#000" stroke-width="3" stroke-linecap="round" opacity="0.28"/>
+  <path d="M416 372 C404 392 390 404 374 410" stroke="#000" stroke-width="3" stroke-linecap="round" opacity="0.28"/>
+</svg>

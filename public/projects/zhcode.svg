@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none" role="img" aria-label="ZHCODE AI coding agent terminal mockup">
+  <rect width="1600" height="900" fill="#000"/>
+  <!-- window frame -->
+  <rect x="80" y="70" width="1440" height="760" fill="#000" stroke="#fff" stroke-width="3"/>
+  <line x1="80" y1="140" x2="1520" y2="140" stroke="#fff" stroke-width="3"/>
+  <text x="112" y="116" font-family="monospace" font-size="24" letter-spacing="4" fill="#fff">ZHCODE</text>
+  <text x="1488" y="116" font-family="monospace" font-size="20" letter-spacing="3" fill="#fff" text-anchor="end">AGENT — ACTIVE</text>
+
+  <!-- left: plan column -->
+  <line x1="700" y1="140" x2="700" y2="830" stroke="#fff" stroke-width="3"/>
+  <text x="112" y="200" font-family="monospace" font-size="18" letter-spacing="3" fill="#fff" opacity="0.6">PLAN</text>
+
+  <rect x="112" y="230" width="26" height="26" fill="#fff"/>
+  <text x="156" y="250" font-family="monospace" font-size="20" fill="#fff">Read repository structure</text>
+
+  <rect x="112" y="290" width="26" height="26" fill="#fff"/>
+  <text x="156" y="310" font-family="monospace" font-size="20" fill="#fff">Locate entry module</text>
+
+  <rect x="112" y="350" width="26" height="26" fill="#fff"/>
+  <text x="156" y="370" font-family="monospace" font-size="20" fill="#fff">Draft typed interface</text>
+
+  <rect x="112" y="410" width="26" height="26" fill="none" stroke="#fff" stroke-width="3"/>
+  <text x="156" y="430" font-family="monospace" font-size="20" fill="#fff" opacity="0.5">Apply edits + verify</text>
+
+  <rect x="112" y="470" width="26" height="26" fill="none" stroke="#fff" stroke-width="3"/>
+  <text x="156" y="490" font-family="monospace" font-size="20" fill="#fff" opacity="0.5">Run checks</text>
+
+  <!-- step line -->
+  <line x1="125" y1="256" x2="125" y2="406" stroke="#fff" stroke-width="3"/>
+
+  <!-- tool calls -->
+  <text x="112" y="590" font-family="monospace" font-size="18" letter-spacing="3" fill="#fff" opacity="0.6">TOOL CALLS</text>
+  <text x="112" y="636" font-family="monospace" font-size="19" fill="#fff">read( src/app/api/route.ts )</text>
+  <text x="112" y="678" font-family="monospace" font-size="19" fill="#fff">search( "handler" ) → 7 matches</text>
+  <text x="112" y="720" font-family="monospace" font-size="19" fill="#fff">write( src/lib/agent.ts )</text>
+  <text x="112" y="762" font-family="monospace" font-size="19" fill="#fff">run( tsc --noEmit ) → clean</text>
+
+  <!-- right: diff column -->
+  <text x="740" y="200" font-family="monospace" font-size="18" letter-spacing="3" fill="#fff" opacity="0.6">EDIT — src/lib/agent.ts</text>
+  <rect x="740" y="230" width="740" height="410" fill="#0d0d0d" stroke="#fff" stroke-width="2"/>
+  <g font-family="monospace" font-size="19">
+    <text x="770" y="278" fill="#fff" opacity="0.45">type ToolResult = {</text>
+    <text x="770" y="318" fill="#fff" opacity="0.45">  ok: boolean;</text>
+    <text x="770" y="358" fill="#fff" opacity="0.45">  output: string;</text>
+    <text x="770" y="398" fill="#fff" opacity="0.45">};</text>
+
+    <rect x="756" y="424" width="708" height="40" fill="#fff"/>
+    <text x="770" y="452" fill="#000">+ export async function runTool(</text>
+
+    <rect x="756" y="470" width="708" height="40" fill="#fff"/>
+    <text x="770" y="498" fill="#000">+   call: ToolCall,</text>
+
+    <rect x="756" y="516" width="708" height="40" fill="#fff"/>
+    <text x="770" y="544" fill="#000">+ ): Promise&lt;ToolResult&gt; { … }</text>
+
+    <text x="770" y="602" fill="#fff" opacity="0.45">export const loop = createLoop(runTool);</text>
+  </g>
+
+  <!-- status -->
+  <rect x="740" y="680" width="740" height="110" fill="#fff"/>
+  <text x="770" y="730" font-family="monospace" font-size="20" letter-spacing="3" fill="#000">VERIFY</text>
+  <text x="770" y="766" font-family="monospace" font-size="20" fill="#000">types clean · 0 errors · loop stable</text>
+</svg>
